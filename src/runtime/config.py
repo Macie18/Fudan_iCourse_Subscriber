@@ -27,14 +27,13 @@ USER_AGENT = (
 # 现的那条；这避免 Summarizer 内部按 name 索引 client 字典时被后写覆盖。
 MODEL_PROVIDERS: list[dict] = [
     {
-        "name": "kimi",
-        "api_key_env": "MOONSHOT_API_KEY",
-        "base_url_env": "MOONSHOT_BASE_URL",
-        "default_base_url": "https://api.moonshot.cn/v1",
-        "models": ["kimi-k3.1-pro"],
+        "name": "kimi_code",
+        "api_key_env": "KIMI_CODE_API_KEY",
+        "base_url_env": "KIMI_CODE_BASE_URL",
+        "default_base_url": "https://api.kimi.com/coding/v1",
+        "models": ["k3"],
     },
 ]
-
 
 def resolve_model_providers() -> list[dict]:
     """Resolve MODEL_PROVIDERS into runtime configs.
